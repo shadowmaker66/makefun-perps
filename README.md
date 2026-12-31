@@ -1,3 +1,7 @@
+[![make.fun · predicted-perps-week-01](https://make.fun/badge/predicted-perps-week-01.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![rank](https://make.fun/badge/predicted-perps-week-01/shadowmaker66/makefun-perps/rank.svg)](https://make.fun/bounty/predicted-perps-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![reward](https://make.fun/badge/predicted-perps-week-01/shadowmaker66/makefun-perps/reward.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+
 # make.fun 加密永续 Week 01 — 策略备稿
 
 - 奖池 $100 / 25 名，截止 **2027-01-03 07:47 北京时间**（同预测市场单）
